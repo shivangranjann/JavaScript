@@ -37,3 +37,37 @@ const myFunction = function() {
 console.log(typeof heros);
 
 // https://262.ecma-international.org/5.1/#sec-11.4.3
+
+// ******************************************************************
+
+
+
+
+
+
+
+
+
+// Stack (Primitive) and Heap (Non-Primitive)
+
+let myName = "Shivang"
+
+let anotherName = myName
+anotherName = "Shivang Ranjan"
+
+console.log(myName);
+console.log(anotherName);
+
+
+let userOne = {
+    email: "shivang@example.com",
+    upi: "shivang@upi"
+
+}
+
+let userTwo = userOne
+
+userTwo.email = "usertwo@example.com"
+
+console.log(userOne.email);
+console.log(userTwo.email);
